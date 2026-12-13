@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML y CSS | Programación Aplicaciones Web</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <!-- CABECERA -->
+        <header class="cabecera">
+            <p class="unidad">Unidad I. Presentación de la Información · HTML y CSS</p>
+            <h1>PROGRAMACIÓN APLICACIONES WEB</h1>
+        </header>
+
+        <!-- MENÚ -->
+        <nav class="menu" aria-label="Menú principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="htmlcss.html" class="activo">HTML y CSS</a></li>
+                <li><a href="javascript.html">JavaScript</a></li>
+                <li><a href="python.html">Python</a></li>
+            </ul>
+        </nav>
+
+        <!-- CUERPO -->
+        <main class="cuerpo">
+            <h2>HTML y CSS: Estructura y Presentación</h2>
+            <p>
+                <strong>HTML (HyperText Markup Language)</strong> define la estructura y el significado del contenido de una página web, mientras que <strong>CSS (Cascading Style Sheets)</strong> se encarga de la presentación visual: colores, tipografías, márgenes y distribución en pantalla.
+            </p>
+
+            <h3>Etiquetas semánticas principales en HTML5</h3>
+            <ul class="lista">
+                <li><code>&lt;header&gt;</code>: Representa la cabecera o encabezado de la página.</li>
+                <li><code>&lt;nav&gt;</code>: Agrupa los enlaces de navegación del menú principal.</li>
+                <li><code>&lt;main&gt;</code>: Contiene el cuerpo principal y único de cada documento.</li>
+                <li><code>&lt;footer&gt;</code>: Define el pie de página con datos de cierre o autoría.</li>
+            </ul>
+
+            <h3>Ejemplo básico de estructura HTML y regla CSS</h3>
+<pre><code>&lt;header class="cabecera"&gt;
+    &lt;h1&gt;Programación Aplicaciones Web&lt;/h1&gt;
+&lt;/header&gt;
+
+/* Regla CSS correspondiente */
+.cabecera {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 24px;
+    text-align: center;
+}</code></pre>
+
+            <a href="index.html" class="boton">Volver al Inicio</a>
+        </main>
+
+        <!-- PIE -->
+        <footer class="pie">
+            <p><span>Programación Aplicaciones Web</span> · Sección HTML y CSS (<code>htmlcss.html</code>)</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python | Programación Aplicaciones Web</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <!-- CABECERA -->
+        <header class="cabecera">
+            <p class="unidad">Unidad I. Presentación de la Información · HTML y CSS</p>
+            <h1>PROGRAMACIÓN APLICACIONES WEB</h1>
+        </header>
+
+        <!-- MENÚ -->
+        <nav class="menu" aria-label="Menú principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="htmlcss.html">HTML y CSS</a></li>
+                <li><a href="javascript.html">JavaScript</a></li>
+                <li><a href="python.html" class="activo">Python</a></li>
+            </ul>
+        </nav>
+
+        <!-- CUERPO -->
+        <main class="cuerpo">
+            <h2>Python en Aplicaciones Web</h2>
+            <p>
+                <strong>Python</strong> es un lenguaje versátil y legible muy utilizado en el desarrollo web del lado del servidor (<strong>backend</strong>). Se encarga de procesar datos, conectarse a bases de datos, gestionar rutas y enviar respuestas HTML o JSON al navegador.
+            </p>
+
+            <h3>Frameworks web populares en Python</h3>
+            <ul class="lista">
+                <li><strong>Flask:</strong> Microframework ligero ideal para aprender rutas, plantillas HTML y APIs sencillas.</li>
+                <li><strong>Django:</strong> Framework completo con panel de administración, ORM y seguridad integrada.</li>
+                <li><strong>FastAPI:</strong> Framework moderno y rápido orientado a la creación de APIs REST.</li>
+            </ul>
+
+            <h3>Ejemplo mínimo de servidor web con Flask</h3>
+<pre><code>from flask import Flask, render_template
+
+app = Flask(__name__)
+
+@app.route('/')
+def inicio():
+    return render_template('index.html')
+
+if __name__ == '__main__':
+    app.run(debug=True)</code></pre>
+
+            <a href="index.html" class="boton">Volver al Inicio</a>
+        </main>
+
+        <!-- PIE -->
+        <footer class="pie">
+            <p><span>Programación Aplicaciones Web</span> · Sección Python (<code>python.html</code>)</p>
+        </footer>
+    </div>
+</body>
+</html>

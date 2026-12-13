@@ -1,0 +1,243 @@
+/* Estilos generales - Unidad I: Presentación de la Información */
+:root {
+    --color-cabecera: #0f172a;
+    --color-menu: #1e3a8a;
+    --color-acento: #2563eb;
+    --color-acento-hover: #3b82f6;
+    --color-fondo: #f1f5f9;
+    --color-cuerpo: #ffffff;
+    --color-texto: #1e293b;
+    --color-texto-suave: #475569;
+    --color-borde: #cbd5e1;
+    --color-pie: #0f172a;
+    --radio: 8px;
+    --sombra: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Contenedor principal */
+.contenedor {
+    width: 92%;
+    max-width: 1000px;
+    margin: 24px auto;
+    background-color: var(--color-cuerpo);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio);
+    box-shadow: var(--sombra);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/* 1. CABECERA */
+.cabecera {
+    background: linear-gradient(135deg, var(--color-cabecera), var(--color-menu));
+    color: #ffffff;
+    padding: 28px 24px;
+    text-align: center;
+}
+
+.cabecera .unidad {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #93c5fd;
+    margin-bottom: 6px;
+}
+
+.cabecera h1 {
+    font-size: 1.9rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* 2. MENÚ */
+.menu {
+    background-color: var(--color-menu);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    border-bottom: 3px solid var(--color-acento);
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.menu li a {
+    display: block;
+    padding: 14px 24px;
+    color: #e2e8f0;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.menu li a:hover {
+    background-color: var(--color-acento-hover);
+    color: #ffffff;
+}
+
+.menu li a.activo {
+    background-color: var(--color-acento);
+    color: #ffffff;
+}
+
+/* 3. CUERPO */
+.cuerpo {
+    padding: 32px 28px;
+    flex: 1;
+}
+
+.cuerpo h2 {
+    color: var(--color-menu);
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+    border-bottom: 2px solid var(--color-fondo);
+    padding-bottom: 8px;
+}
+
+.cuerpo h3 {
+    color: var(--color-texto);
+    font-size: 1.15rem;
+    margin: 20px 0 8px;
+}
+
+.cuerpo p {
+    margin-bottom: 14px;
+    color: var(--color-texto-suave);
+}
+
+.cuerpo ul.lista {
+    margin: 10px 0 18px 22px;
+    color: var(--color-texto-suave);
+}
+
+.cuerpo ul.lista li {
+    margin-bottom: 6px;
+}
+
+/* Tarjetas de sección */
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-top: 22px;
+}
+
+.tarjeta {
+    background-color: var(--color-fondo);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio);
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.tarjeta h3 {
+    margin-top: 0;
+    color: var(--color-menu);
+}
+
+.boton {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 9px 16px;
+    background-color: var(--color-acento);
+    color: #ffffff;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.2s ease;
+}
+
+.boton:hover {
+    background-color: var(--color-menu);
+}
+
+/* Bloques de código */
+pre {
+    background-color: #0f172a;
+    color: #e2e8f0;
+    padding: 16px;
+    border-radius: var(--radio);
+    overflow-x: auto;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 0.9rem;
+    margin: 14px 0 20px;
+}
+
+/* Caja interactiva para JavaScript */
+.demo-js {
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: var(--radio);
+    padding: 18px;
+    margin: 18px 0;
+}
+
+.demo-js input {
+    padding: 8px 12px;
+    border: 1px solid var(--color-borde);
+    border-radius: 6px;
+    font-size: 0.95rem;
+    margin-right: 8px;
+}
+
+.resultado-js {
+    margin-top: 12px;
+    font-weight: 600;
+    color: var(--color-menu);
+}
+
+/* 4. PIE */
+.pie {
+    background-color: var(--color-pie);
+    color: #cbd5e1;
+    text-align: center;
+    padding: 16px 20px;
+    font-size: 0.88rem;
+}
+
+.pie span {
+    color: #93c5fd;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .menu ul {
+        flex-direction: column;
+    }
+
+    .menu li a {
+        text-align: center;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .cuerpo {
+        padding: 22px 18px;
+    }
+}

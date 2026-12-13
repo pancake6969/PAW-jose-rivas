@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript | Programación Aplicaciones Web</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <!-- CABECERA -->
+        <header class="cabecera">
+            <p class="unidad">Unidad I. Presentación de la Información · HTML y CSS</p>
+            <h1>PROGRAMACIÓN APLICACIONES WEB</h1>
+        </header>
+
+        <!-- MENÚ -->
+        <nav class="menu" aria-label="Menú principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="htmlcss.html">HTML y CSS</a></li>
+                <li><a href="javascript.html" class="activo">JavaScript</a></li>
+                <li><a href="python.html">Python</a></li>
+            </ul>
+        </nav>
+
+        <!-- CUERPO -->
+        <main class="cuerpo">
+            <h2>JavaScript: Interactividad en el Navegador</h2>
+            <p>
+                <strong>JavaScript</strong> es el lenguaje de programación que se ejecuta en el navegador del usuario (frontend). Permite responder a eventos como clics o escritura, validar formularios y modificar el contenido de la página dinámicamente mediante el <strong>DOM (Document Object Model)</strong>.
+            </p>
+
+            <h3>Prueba interactiva en vivo</h3>
+            <div class="demo-js">
+                <p>Ingresa tu nombre para ver cómo JavaScript actualiza esta sección:</p>
+                <input type="text" id="input-nombre" placeholder="Tu nombre...">
+                <button type="button" id="btn-saludar" class="boton">Saludar</button>
+                <button type="button" id="btn-contador" class="boton">Contar clic</button>
+                <p id="salida-saludo" class="resultado-js"></p>
+                <p id="texto-contador" class="resultado-js">Clics registrados: 0</p>
+            </div>
+
+            <h3>Ejemplo de código JavaScript</h3>
+<pre><code>const boton = document.getElementById('btn-saludar');
+
+boton.addEventListener('click', () =&gt; {
+    alert('¡Hola desde JavaScript!');
+});</code></pre>
+
+            <a href="index.html" class="boton">Volver al Inicio</a>
+        </main>
+
+        <!-- PIE -->
+        <footer class="pie">
+            <p><span>Programación Aplicaciones Web</span> · Sección JavaScript (<code>javascript.html</code>)</p>
+        </footer>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>
